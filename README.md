@@ -2,7 +2,9 @@
 
 Small, reusable skills for AI coding agents, written as plain `SKILL.md` files. The aim is a library where each skill says what it does, what it does not do, and how much evidence stands behind it.
 
-This is an early library: two skills, both still pilots.
+**This is Shenetic's internal working library.** It is publicly visible, but no licence is granted for reuse yet. A separate open-source library for others is planned and does not exist yet.
+
+It is early: two skills, both still pilots.
 
 ## What is here
 
@@ -52,7 +54,7 @@ The router expects `registry.json` and the skill paths from this repository, so 
 ## Rules for using and changing skills
 
 - Your project's own instructions and permissions come before any skill.
-- Keep secrets, logs, builds, saves and private data in your project, not here.
+- This repository is publicly readable. Keep company-private information, client details, secrets, logs, builds, saves and private data in the project, not here.
 - Pin a release or commit you have read. Do not auto-fetch `main`.
 - New skills follow the [template](templates/SKILL-TEMPLATE.md) and [quality standard](core/QUALITY-STANDARD.md): provenance, limitations and evidence are required.
 - Skills from elsewhere go through the [external skill intake process](core/EXTERNAL-SKILL-INTAKE.md).
@@ -65,4 +67,4 @@ The playtesting skill is an original synthesis. The projects that informed it ar
 
 ## Licence
 
-No licence has been chosen yet, so normal copyright applies. One will be added.
+None. Normal copyright applies.

@@ -1,5 +1,7 @@
 # Shenetic library agent rules
 
+This repository is Shenetic's internal library but is publicly readable. Never commit company-private information: internal plans, client or customer details, unreleased product details, credentials or personal data. Do not add a licence without the owner's decision.
+
 This repository is a skill library, not an application/game. The active target project comes from the user's explicit request and that project's own AGENTS.md. Do not guess the project from repository names or old memory.
 
 - Follow system/provider safety and user permissions, then target-project policy, then skill guidance.

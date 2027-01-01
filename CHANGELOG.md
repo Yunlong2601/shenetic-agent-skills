@@ -1,4 +1,6 @@
 # Changelog
+## 0.1.3 (2027-01-01)
+- Marked as Shenetic's internal library (publicly visible, no reuse licence) and added a rule keeping company-private information out.
 ## 0.1.2 (2027-01-01)
 - Added Antigravity install paths and a written intake process for external skills (not yet exercised).
 ## 0.1.1 (2027-01-01)
