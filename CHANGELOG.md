@@ -1,4 +1,11 @@
 # Changelog
+## 0.3.0 (2027-01-01)
+- Automatic checks for metadata, links, duplicated text and unsafe content, with tests, run on every push and pull request.
+- Releases: fixed version tags, a `stable` branch for devices, and rollback steps.
+- Skill router 1.1.0: confirms the project first, and steps aside when the agent already lists skills.
+- Project isolation rules, a stricter benchmark method, and the first trial result.
+- `link_skills.py` links a release into each agent's skills folder.
+- The playtesting and handoff skills are unchanged.
 ## 0.2.0 (2027-01-01)
 - Added the `shenetic-ai-handoff` skill (pilot).
 ## 0.1.3 (2027-01-01)
