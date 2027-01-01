@@ -1,0 +1,8 @@
+logs/
+builds/
+saves/
+*.log
+.env
+.env.*
+node_modules/
+__pycache__/

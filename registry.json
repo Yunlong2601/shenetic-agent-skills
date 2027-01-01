@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "libraryVersion": "0.1.1",
+  "router": "core/skill-router/SKILL.md",
+  "skills": [
+    {
+      "id": "shenetic-skill-router",
+      "domain": "core",
+      "version": "1.0.0",
+      "path": "core/skill-router/SKILL.md",
+      "status": "pilot",
+      "triggers": ["skill selection", "task routing"],
+      "exclusions": ["replacing project instructions"]
+    },
+    {
+      "id": "shenetic-ai-playtesting",
+      "domain": "game-development",
+      "version": "1.0.0",
+      "path": "skills/game-development/ai-playtesting/SKILL.md",
+      "status": "pilot",
+      "triggers": ["playtest", "play the game", "gameplay QA", "milestone comparison"],
+      "exclusions": ["code-only audit", "automatic game changes"],
+      "references": ["skills/game-development/ai-playtesting/REPORT-TEMPLATE.md", "skills/game-development/ai-playtesting/SOURCES.md"]
+    }
+  ],
+  "plannedDomains": ["software-engineering", "web-development", "mobile-development", "ai-engineering", "creative-production", "data-engineering", "cybersecurity", "infrastructure", "business"]
+}

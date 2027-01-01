@@ -1,0 +1,14 @@
+# Playtest report template
+- Build/checkpoint and SHA256:
+- Commit if known, resolution/platform:
+- Route version, lane A/B/C, input method:
+- Save folder / fixture / seed and limitations:
+- Start/end, retry count:
+- Actual log and screenshot paths:
+- Build/verification status:
+- Checkpoints: ID | expected | observed | status | screenshot/log | time/clicks if measured
+- Findings: severity | confidence | exact repro | expected/actual | evidence | player impact | next step
+- Comparable scores (1-10, reason): navigation, visual consistency, readability, feedback, pacing. Mark unobserved as N/A; never invent numbers.
+- Before/after: identical scenario + conditions; comparison evidence; regressions and improvements
+- Blocked/untested:
+- Next decision/action:
