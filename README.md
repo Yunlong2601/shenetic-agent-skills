@@ -24,6 +24,7 @@ A skill is a folder containing `SKILL.md`. Clone this repository, then copy the 
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` |
 | [Codex](https://developers.openai.com/codex/skills) | `~/.agents/skills/` | `.agents/skills/` |
 | [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `~/.gemini/skills/` or `~/.agents/skills/` | `.gemini/skills/` or `.agents/skills/` |
+| [Antigravity](https://antigravity.google/docs/skills/) | `~/.gemini/config/skills/` | `.agents/skills/` |
 | [Cursor](https://cursor.com/docs/skills) | `~/.cursor/skills/` or `~/.agents/skills/` | `.cursor/skills/` or `.agents/skills/` |
 
 These paths come from each product's documentation as of January 2027. Installation of these skills has not been tested in each agent.
@@ -54,6 +55,7 @@ The router expects `registry.json` and the skill paths from this repository, so 
 - Keep secrets, logs, builds, saves and private data in your project, not here.
 - Pin a release or commit you have read. Do not auto-fetch `main`.
 - New skills follow the [template](templates/SKILL-TEMPLATE.md) and [quality standard](core/QUALITY-STANDARD.md): provenance, limitations and evidence are required.
+- Skills from elsewhere go through the [external skill intake process](core/EXTERNAL-SKILL-INTAKE.md).
 
 `scripts/validate-registry.ps1` checks that registry entries, IDs, versions and referenced files match. It does not check that a skill works.
 

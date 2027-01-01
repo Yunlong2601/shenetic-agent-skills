@@ -1,4 +1,6 @@
 # Changelog
+## 0.1.2 (2027-01-01)
+- Added Antigravity install paths and a written intake process for external skills (not yet exercised).
 ## 0.1.1 (2027-01-01)
 - First public release. README rewritten with per-agent install steps and honest status of each skill.
 - Example launcher generalized: takes the executable path instead of one game's build layout.
