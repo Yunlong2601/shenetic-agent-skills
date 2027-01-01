@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "0.1.3",
+  "libraryVersion": "0.2.0",
   "router": "core/skill-router/SKILL.md",
   "skills": [
     {
@@ -21,7 +21,17 @@
       "triggers": ["playtest", "play the game", "gameplay QA", "milestone comparison"],
       "exclusions": ["code-only audit", "automatic game changes"],
       "references": ["skills/game-development/ai-playtesting/REPORT-TEMPLATE.md", "skills/game-development/ai-playtesting/SOURCES.md"]
+    },
+    {
+      "id": "shenetic-ai-handoff",
+      "domain": "ai-engineering",
+      "version": "0.1.0",
+      "path": "skills/ai-engineering/ai-handoff/SKILL.md",
+      "status": "pilot",
+      "triggers": ["handoff", "usage running out", "switching agents", "resume another agent's work"],
+      "exclusions": ["finished tasks", "granting permissions"],
+      "references": []
     }
   ],
-  "plannedDomains": ["software-engineering", "web-development", "mobile-development", "ai-engineering", "creative-production", "data-engineering", "cybersecurity", "infrastructure", "business"]
+  "plannedDomains": ["software-engineering", "web-development", "mobile-development", "creative-production", "data-engineering", "cybersecurity", "infrastructure", "business"]
 }

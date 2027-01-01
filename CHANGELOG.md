@@ -1,4 +1,6 @@
 # Changelog
+## 0.2.0 (2027-01-01)
+- Added the `shenetic-ai-handoff` skill (pilot).
 ## 0.1.3 (2027-01-01)
 - Marked as Shenetic's internal library (publicly visible, no reuse licence) and added a rule keeping company-private information out.
 ## 0.1.2 (2027-01-01)

@@ -4,18 +4,19 @@ Small, reusable skills for AI coding agents, written as plain `SKILL.md` files. 
 
 **This is Shenetic's internal working library.** It is publicly visible, but no licence is granted for reuse yet. A separate open-source library for others is planned and does not exist yet.
 
-It is early: two skills, both still pilots.
+It is early: three skills, all still pilots.
 
 ## What is here
 
 | Skill | What it does | Status | Evidence so far |
 | --- | --- | --- | --- |
 | [`shenetic-ai-playtesting`](skills/game-development/ai-playtesting/SKILL.md) | Playtest a real game build with normal controls, keeping blind play, diagnostics and regression tests as separate evidence | **Pilot** | One Unity game: a partial real-player run and a scripted title-screen capture. Not tried on other engines |
+| [`shenetic-ai-handoff`](skills/ai-engineering/ai-handoff/SKILL.md) | Pass unfinished work between agents or devices | **Pilot** | Written from real handoff notes. Not benchmarked |
 | [`shenetic-skill-router`](core/skill-router/SKILL.md) | Pick the smallest relevant skill from `registry.json` | **Pilot** | Written and inspected only. No benchmark |
 
 **Validated** skills (backed by a reproducible benchmark): none yet.
 
-**Planned, not written:** software engineering, web development, mobile development, AI engineering, creative production, data engineering, cybersecurity, infrastructure, business. There are no files for these.
+**Planned, not written:** software engineering, web development, mobile development, creative production, data engineering, cybersecurity, infrastructure, business. There are no files for these.
 
 ## Install a skill
 
