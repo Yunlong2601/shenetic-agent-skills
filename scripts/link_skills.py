@@ -14,7 +14,12 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def is_link(path):
-    return path.is_symlink() or getattr(os.path, "isjunction", lambda _: False)(path)
+    # readlink also recognises Windows junctions on Python versions without os.path.isjunction
+    try:
+        os.readlink(path)
+        return True
+    except OSError:
+        return False
 
 
 def remove_link(path):
