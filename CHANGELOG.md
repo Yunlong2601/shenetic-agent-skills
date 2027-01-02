@@ -1,4 +1,7 @@
 # Changelog
+## 0.4.0 (2027-01-02)
+- New pilot skills: `shenetic-game-vfx`, `shenetic-game-ui` and `shenetic-unity-gameplay`. None is benchmarked. Each steps aside when a project has its own skill for the same job.
+- External skill intake: steps for turning a video or article into a lasting lesson.
 ## 0.3.0 (2027-01-01)
 - Automatic checks for metadata, links, duplicated text and unsafe content, with tests, run on every push and pull request.
 - Releases: fixed version tags, a `stable` branch for devices, and rollback steps.
