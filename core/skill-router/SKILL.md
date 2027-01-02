@@ -1,11 +1,17 @@
 ---
 name: shenetic-skill-router
-description: Select the smallest verified skill for a task without mixing projects or loading unrelated guides.
-version: 1.0.0
+description: Choose which skill to load when an agent does not list skills by itself, or when several skills seem to fit. Confirms the project first and loads as little as possible.
+version: 1.1.0
 ---
 # Skill router
-1. Identify requested outcome, target project, environment, constraints and allowed changes. Read target AGENTS.md and current task.
-2. Consult registry.json for explicit trigger and exclusions; select the best fitting active skill. Planned/retired entries are not callable. If equally relevant, prefer target-project skill and load at most one additional cross-cutting skill for a concrete need.
-3. Open the selected SKILL.md and only relevant references. Never load every category, invent a missing skill or run an unknown external tool.
-4. Tools and model presence are separate from skills; verify capability and permissions before execution. Fall back to actual available evidence or report blocked.
-5. Return tested outcome, limitations, artifacts and next steps; preserve target-project status. Proposed company-level lessons require quality review and versioned changes.
+
+If your tool already lists skills and one clearly fits, load that one and skip this file.
+
+1. **Confirm the project.** Name the folder or repository the user means and read its own instruction file. If the request could mean two projects, ask. Do not guess from memory, a similar name or the last session. See [project isolation](../PROJECT-ISOLATION.md).
+2. **Decide if a skill is needed.** Questions, small edits and anything the project already explains need none.
+3. **Pick one.** A project's own skill for the task wins. Otherwise match the request to `triggers` in `registry.json` and drop any skill whose `exclusions` apply. Skip `retired` entries. Planned domains have no skills.
+4. **Add a second only for a separate need** the first does not cover. Never load a category or the whole library.
+5. **Open only that `SKILL.md`.** Open its references when a step calls for them.
+6. **No match:** say so and work from the project's documentation. Do not invent a skill or install one.
+
+A skill never grants permission. Check that the tools it mentions exist here before relying on them.

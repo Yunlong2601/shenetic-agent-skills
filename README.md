@@ -30,7 +30,9 @@ A skill is a folder containing `SKILL.md`. Clone this repository, then copy the 
 | [Antigravity](https://antigravity.google/docs/skills/) | `~/.gemini/config/skills/` | `.agents/skills/` |
 | [Cursor](https://cursor.com/docs/skills) | `~/.cursor/skills/` or `~/.agents/skills/` | `.cursor/skills/` or `.agents/skills/` |
 
-These paths come from each product's documentation as of January 2027. Installation of these skills has not been tested in each agent.
+These paths come from each product's documentation as of January 2027. Codex, Claude Code and Antigravity listed the linked skills on Windows and macOS, and Gemini CLI on macOS. Cursor is untested.
+
+To link every skill at once from a checkout: `python scripts/link_skills.py` shows what it would do, and `--apply` does it. It never replaces a real folder.
 
 Example for Claude Code, in bash:
 
@@ -56,11 +58,12 @@ The router expects `registry.json` and the skill paths from this repository, so 
 
 - Your project's own instructions and permissions come before any skill.
 - This repository is publicly readable. Keep company-private information, client details, secrets, logs, builds, saves and private data in the project, not here.
-- Pin a release or commit you have read. Do not auto-fetch `main`.
+- Use a [release](RELEASING.md), not `main`. Devices follow the approved `stable` version.
+- One project at a time: see [project isolation](core/PROJECT-ISOLATION.md).
 - New skills follow the [template](templates/SKILL-TEMPLATE.md) and [quality standard](core/QUALITY-STANDARD.md): provenance, limitations and evidence are required.
 - Skills from elsewhere go through the [external skill intake process](core/EXTERNAL-SKILL-INTAKE.md).
 
-`scripts/validate-registry.ps1` checks that registry entries, IDs, versions and referenced files match. It does not check that a skill works.
+`python scripts/validate.py` checks metadata, links, duplicated text and unsafe content such as credentials or personal paths. It cannot tell whether a skill works or whether two skills disagree; that needs review and [benchmarks](benchmarks/README.md).
 
 ## Sources
 

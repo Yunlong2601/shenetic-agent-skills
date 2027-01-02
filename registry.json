@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "0.2.0",
+  "libraryVersion": "0.3.0",
   "router": "core/skill-router/SKILL.md",
   "skills": [
     {
       "id": "shenetic-skill-router",
       "domain": "core",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "core/skill-router/SKILL.md",
       "status": "pilot",
       "triggers": ["skill selection", "task routing"],
-      "exclusions": ["replacing project instructions"]
+      "exclusions": ["replacing project instructions", "one skill clearly fits"]
     },
     {
       "id": "shenetic-ai-playtesting",
