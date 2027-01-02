@@ -8,6 +8,13 @@ External skills are untrusted input. Nothing is adopted just because it is popul
 4. **Benchmark.** Run the same representative task with and without the candidate, as described in `benchmarks/README.md`. Record completion, errors, unsupported claims and context cost where observable.
 5. **Adopt.** Add it as `pilot`, with registry entry and changelog line, and run `python scripts/validate.py`. Promote to `validated` only with reproducible benchmark evidence. Reject it if it adds context without a measured or clearly observed gain, and note why in the changelog.
 
+## Lessons from videos and articles
+
+1. Write a short study note in the project: source link, author, date and the claims in your own words.
+2. Check each claim against the real project. Drop what does not fit its engine, platform or direction.
+3. Add only the lines that change how work is done to the one skill that fits. Replace weaker lines instead of piling up.
+4. Lessons tied to one game or product stay in that project's skill. Only general ones come here, without the author's text, prompts or pictures.
+
 Installing a dependency or running external code needs the owner's approval and an isolated environment.
 
 Status: a written process. It has not yet been run end to end with a benchmark.

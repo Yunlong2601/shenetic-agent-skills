@@ -4,7 +4,7 @@ Small, reusable skills for AI coding agents, written as plain `SKILL.md` files. 
 
 **This is Shenetic's internal working library.** It is publicly visible, but no licence is granted for reuse yet. A separate open-source library for others is planned and does not exist yet.
 
-It is early: three skills, all still pilots.
+It is early: six skills, all still pilots.
 
 ## What is here
 
@@ -12,6 +12,9 @@ It is early: three skills, all still pilots.
 | --- | --- | --- | --- |
 | [`shenetic-ai-playtesting`](skills/game-development/ai-playtesting/SKILL.md) | Playtest a real game build with normal controls, keeping blind play, diagnostics and regression tests as separate evidence | **Pilot** | One Unity game: a partial real-player run and a scripted title-screen capture. Not tried on other engines |
 | [`shenetic-ai-handoff`](skills/ai-engineering/ai-handoff/SKILL.md) | Pass unfinished work between agents or devices | **Pilot** | Written from real handoff notes. Not benchmarked |
+| [`shenetic-game-vfx`](skills/game-development/game-vfx/SKILL.md) | Make game effects readable and part of the scene | **Pilot** | Written from project notes. Not benchmarked |
+| [`shenetic-game-ui`](skills/game-development/game-ui/SKILL.md) | Design and review game HUDs and menus | **Pilot** | Written from project notes and one playtest. Not benchmarked |
+| [`shenetic-unity-gameplay`](skills/game-development/unity-gameplay/SKILL.md) | Combat feel, performance, balance and save safety in Unity | **Pilot** | Used on one single-player project. Not benchmarked |
 | [`shenetic-skill-router`](core/skill-router/SKILL.md) | Pick the smallest relevant skill from `registry.json` | **Pilot** | Written and inspected only. No benchmark |
 
 **Validated** skills (backed by a reproducible benchmark): none yet.

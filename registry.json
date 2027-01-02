@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "libraryVersion": "0.3.0",
+  "libraryVersion": "0.4.0",
   "router": "core/skill-router/SKILL.md",
   "skills": [
     {
@@ -30,6 +30,36 @@
       "status": "pilot",
       "triggers": ["handoff", "usage running out", "switching agents", "resume another agent's work"],
       "exclusions": ["finished tasks", "granting permissions"],
+      "references": []
+    },
+    {
+      "id": "shenetic-game-vfx",
+      "domain": "game-development",
+      "version": "0.1.0",
+      "path": "skills/game-development/game-vfx/SKILL.md",
+      "status": "pilot",
+      "triggers": ["game VFX", "spell effect", "attack effect", "impact effect"],
+      "exclusions": ["UI animation", "drawing source art", "project has its own VFX skill"],
+      "references": []
+    },
+    {
+      "id": "shenetic-game-ui",
+      "domain": "game-development",
+      "version": "0.1.0",
+      "path": "skills/game-development/game-ui/SKILL.md",
+      "status": "pilot",
+      "triggers": ["game HUD", "game menu", "inventory screen", "game interface review"],
+      "exclusions": ["websites and business apps", "project has its own game UI skill"],
+      "references": []
+    },
+    {
+      "id": "shenetic-unity-gameplay",
+      "domain": "game-development",
+      "version": "0.1.0",
+      "path": "skills/game-development/unity-gameplay/SKILL.md",
+      "status": "pilot",
+      "triggers": ["Unity combat feel", "Unity performance", "Unity balance tuning", "save compatibility"],
+      "exclusions": ["Unity API questions", "project has its own gameplay skill"],
       "references": []
     }
   ],
